@@ -1,47 +1,73 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=180&text=DAFFA%20PUTRA&fontSize=48&fontColor=8BA4B8&fontAlignY=45&stroke=8BA4B8&strokeWidth=0.5&desc=BACKEND%20DEVELOPER&descSize=13&descAlignY=65&descColor=94A3B8&animation=fadeIn" width="100%" alt="Daffa Putra"/><br/>Building systems. Connecting ideas. Creating solutions.
 
-<br/>""Portfolio" (https://img.shields.io/badge/PORTFOLIO-daffaputra.id-8BA4B8?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://daffaputra.id)
+<div align="center">
 
-</div>---
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=DAFFA%20PUTRA&fontSize=48&fontColor=E6EDF3&fontAlignY=45&desc=BACKEND%20DEVELOPER&descSize=13&descColor=8B949E&descAlignY=68" width="100%" />
 
-"01" — ABOUT ME
-
-I'm a developer focused on building backend systems, API integrations, and digital solutions. I enjoy turning ideas into functional applications through clean and efficient development.
-
-> Backend Development
-> REST API Integration
-> WhatsApp Bot Development
-> Digital Automation
-
-"02" — TECH STACK
-
-<div align="center"><table>
-<tr>
-<td align="center" width="160">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="55" height="55" alt="Node.js"/>
-<br/><br/>
-<strong>Node.js</strong>
 <br/>
-<sub>JavaScript Runtime</sub>
-</td>
-<td align="center" width="160">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="55" height="55" alt="Express.js"/>
+
+Building reliable backends and meaningful digital solutions.
+
 <br/><br/>
-<strong>Express.js</strong>
+
+<a href="https://daffaputra.id">
+  <img src="https://img.shields.io/badge/PORTFOLIO-DAFFAPUTRA.ID-161B22?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+### ABOUT
+
+I'm a developer passionate about backend engineering, API development, and building practical digital solutions.
+
+- Backend Systems & Architecture
+- REST API Development
+- WhatsApp Bot Integration
+- Automation & System Integration
+
+---
+
+### TECHNOLOGIES
+
+<div align="center">
+
+<a href="https://nodejs.org/">
+  <img src="https://skillicons.dev/icons?i=nodejs" width="58" alt="Node.js"/>
+</a>
+&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://expressjs.com/">
+  <img src="https://skillicons.dev/icons?i=express" width="58" alt="Express.js"/>
+</a>
+
 <br/>
-<sub>Backend Framework</sub>
-</td>
-</tr>
-</table></div>"03" — PORTFOLIO
 
-<div align="center">Explore my work, projects, and digital creations.
+<strong>NODE.JS</strong>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<strong>EXPRESS.JS</strong>
 
-<br/><a href="https://daffaputra.id">
-<img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-DAFFAPUTRA.ID-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio"/>
-</a></div>---
+</div>
 
-<div align="center"><img src="https://komarev.com/ghpvc/?username=Daff404&label=PROFILE%20VIEWS&color=8BA4B8&style=flat-square" alt="Profile Views"/><br/><br/>
+---
 
-<sub>Designed & Developed by Daffa Putra</sub>
+### FIND ME
+
+<div align="center">
+
+<a href="https://daffaputra.id">
+  Website
+</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/Daff404">
+  GitHub
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Daff404&label=VISITORS&color=30363D&style=flat-square" />
+
+<br/><br/>
+
+<sub>© 2026 Daffa Putra. Built with passion.</sub>
 
 </div>
