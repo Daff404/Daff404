@@ -1,74 +1,47 @@
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&height=180&text=DAFFA%20PUTRA&fontSize=48&fontColor=8BA4B8&fontAlignY=45&stroke=8BA4B8&strokeWidth=0.5&desc=BACKEND%20DEVELOPER&descSize=13&descAlignY=65&descColor=94A3B8&animation=fadeIn" width="100%" alt="Daffa Putra"/><br/>Building systems. Connecting ideas. Creating solutions.
 
-<div align="center">
+<br/>""Portfolio" (https://img.shields.io/badge/PORTFOLIO-daffaputra.id-8BA4B8?style=for-the-badge&logo=googlechrome&logoColor=white)" (https://daffaputra.id)
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=DAFFA%20PUTRA&fontSize=45&fontColor=8BA4B8&fontAlignY=50" alt="DAFFA PUTRA" width="100%" />
+</div>---
 
-</div>
+"01" — ABOUT ME
 
----
+I'm a developer focused on building backend systems, API integrations, and digital solutions. I enjoy turning ideas into functional applications through clean and efficient development.
 
-### ABOUT
-
-Developer focused on building backend systems, API integrations, and digital solutions.
-
-```text
-> Backend Systems
+> Backend Development
 > REST API Integration
-> WhatsApp Bot API
+> WhatsApp Bot Development
 > Digital Automation
-```
 
----
+"02" — TECH STACK
 
-### TECH STACK
-
-<div align="center">
-
-<table>
+<div align="center"><table>
 <tr>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="45" height="45" alt="Node.js"/>
-<br/><sub><b>Node.js</b></sub>
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="55" height="55" alt="Node.js"/>
+<br/><br/>
+<strong>Node.js</strong>
+<br/>
+<sub>JavaScript Runtime</sub>
 </td>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
-<br/><sub><b>JavaScript</b></sub>
-</td>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="45" height="45" alt="PHP"/>
-<br/><sub><b>PHP</b></sub>
-</td>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="45" height="45" alt="Flutter"/>
-<br/><sub><b>Flutter</b></sub>
-</td>
-<td align="center" width="110">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
-<br/><sub><b>Java</b></sub>
+<td align="center" width="160">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="55" height="55" alt="Express.js"/>
+<br/><br/>
+<strong>Express.js</strong>
+<br/>
+<sub>Backend Framework</sub>
 </td>
 </tr>
-</table>
+</table></div>"03" — PORTFOLIO
 
-</div>
+<div align="center">Explore my work, projects, and digital creations.
 
----
+<br/><a href="https://daffaputra.id">
+<img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-DAFFAPUTRA.ID-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio"/>
+</a></div>---
 
-### PORTOFOLIO
+<div align="center"><img src="https://komarev.com/ghpvc/?username=Daff404&label=PROFILE%20VIEWS&color=8BA4B8&style=flat-square" alt="Profile Views"/><br/><br/>
 
-<div align="center">
-
-**Explore my work and projects**
-
-<a href="https://daffaputra.id">
-  <img src="https://img.shields.io/badge/daffaputra.id-111827?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="daffaputra.id"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Daff404&label=PROFILE+VIEWS&color=64748B&style=flat-square" alt="Profile Views"/>
+<sub>Designed & Developed by Daffa Putra</sub>
 
 </div>
