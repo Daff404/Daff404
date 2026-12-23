@@ -1,83 +1,121 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172B3A,100:164E63&height=220&section=header&text=DAFFA%20PUTRA&fontSize=48&fontColor=E6EDF3&fontAlignY=38&desc=BACKEND%20DEVELOPER&descSize=15&descAlignY=58&descColor=8BA4B8&animation=fadeIn" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=220&section=header&text=DAFFA%20PUTRA&fontSize=58&fontColor=E2E8F0&fontAlignY=42&desc=BACKEND%20ENGINEER%20%2F%20DIGITAL%20BUILDER&descSize=13&descColor=67E8F9&descAlignY=65&fontFamily=Space%20Grotesk&animation=fadeIn" />
 
 <br/>
 
-### Building systems. Connecting ideas. Creating solutions.
-
-<br/>
-
-<a href="https://daffaputra.id">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-daffaputra.id-161B22?style=for-the-badge" />
-</a>
+<sub>DESIGNING • DEVELOPING • BUILDING</sub>
 
 <br/><br/>
 
+**Building reliable systems and meaningful digital experiences.**
+
+<br/><br/>
+
+<a href="https://daffaputra.id">
+<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-DAFFAPUTRA.ID-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
 </div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a developer focused on backend development, API integration, and building digital solutions.
-
-I enjoy creating functional systems, developing APIs, and turning ideas into practical applications.
 
 <br/>
 
-## ⚡ Tech Stack
+## About
+
+I'm a developer passionate about backend engineering, API development, and digital solutions.
+
+My focus is building efficient systems, connecting services, and developing applications that solve real problems.
+
+<br/>
+
+## Core Technologies
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/EXPRESS.JS-FFFFFF?style=for-the-badge&logo=express&logoColor=000000" />
+<table>
+<tr>
+<td align="center" width="50%" bgcolor="#111827">
+
+<br/>
+
+<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/node-js.svg" width="48" height="48" alt="Node.js"/>
+
+<br/><br/>
+
+<strong>NODE.JS</strong>
+
+<sub>JavaScript Runtime</sub>
+
+<br/><br/>
+
+</td>
+<td align="center" width="50%" bgcolor="#111827">
+
+<br/>
+
+<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/solid/server.svg" width="48" height="48" alt="Express.js"/>
+
+<br/><br/>
+
+<strong>EXPRESS.JS</strong>
+
+<sub>Backend Framework</sub>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
 <br/>
 
-## 🛠️ What I Do
+## What I Build
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Backend%20Development-161B22?style=for-the-badge&logo=serverfault&logoColor=8BA4B8" />
-<img src="https://img.shields.io/badge/REST%20API-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" />
+<img src="https://img.shields.io/badge/BACKEND%20ENGINEERING-111827?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20API-111827?style=for-the-badge"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/WhatsApp%20Bot-161B22?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
-<img src="https://img.shields.io/badge/Automation-161B22?style=for-the-badge&logo=dependabot&logoColor=8BA4B8" />
+<img src="https://img.shields.io/badge/WHATSAPP%20INTEGRATION-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIGITAL%20AUTOMATION-111827?style=for-the-badge"/>
 
 </div>
 
 <br/>
 
-## 🚀 Currently Building
+## Current Focus
 
-Developing backend systems, API integrations, and digital applications with a focus on functionality, reliability, and performance.
+Building backend applications and API-driven solutions with an emphasis on:
+
+- Clean and maintainable architecture.
+- Reliable API integrations.
+- Practical automation.
+- Performance and functionality.
 
 <br/>
 
-## 🌐 Find Me
+## Connect
 
 <div align="center">
 
 <a href="https://daffaputra.id">
-<img src="https://img.shields.io/badge/WEBSITE-DAFFAPUTRA.ID-161B22?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/WEBSITE-0B1220?style=for-the-badge&logo=googlechrome&logoColor=67E8F9"/>
 </a>
-
 <a href="https://github.com/Daff404">
-<img src="https://img.shields.io/badge/GITHUB-Daff404-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Daff404&label=PROFILE%20VIEWS&color=164E63&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Daff404&label=PROFILE%20VISITORS&color=0891B2&style=flat-square"/>
 
 <br/><br/>
 
-<sub>© 2026 Daffa Putra · Built with passion.</sub>
+<sub>© 2026 DAFFA PUTRA — All rights reserved.</sub>
 
 </div>
