@@ -1,9 +1,10 @@
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=DAFFA%20PUTRA&fontSize=45&fontColor=8BA4B8&fontAlignY=50&fontFamily=Orbitron" alt="DAFFA PUTRA" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=140&text=DAFFA%20PUTRA&fontSize=45&fontColor=8BA4B8&fontAlignY=50&fontFamily=Orbitron" alt="DAFFA PUTRA" width="100%" />
 </div>
 
 ---
+
 
 ### TECH
 
@@ -33,10 +34,10 @@ Explore my work and projects
 <br/><br/>
 
 <a href="https://daffaputra.id">
-  <img src="https://img.shields.io/badge/WEBSITE-daffaputra.id-111827?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio"/>
 </a>
 <a href="https://www.tiktok.com/@dappa00">
-  <img src="https://img.shields.io/badge/TIKTOK-@dappa00-111827?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok"/>
+  <img src="https://img.shields.io/badge/TIKTOK-111827?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok"/>
 </a>
 
 </div>
