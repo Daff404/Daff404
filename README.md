@@ -5,18 +5,7 @@
 
 ---
 
-### ABOUT
-
-Developer focused on building backend systems, API integrations, and digital solutions.
-
-> Backend Systems  
-> REST API Integration  
-> WhatsApp Bot API  
-> Digital Automation
-
----
-
-### TECH STACK
+### TECH
 
 <div align="center">
 <table>
