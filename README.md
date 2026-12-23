@@ -1,121 +1,53 @@
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=transparent&height=140&text=DAFFA%20PUTRA&fontSize=48&fontColor=8BA4B8&fontAlignY=50&animation=fadeIn" alt="DAFFA PUTRA" width="100%"/><br/>BACKEND DEVELOPER
 
-<div align="center">
+Building systems. Connecting ideas. Creating solutions.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=220&section=header&text=DAFFA%20PUTRA&fontSize=58&fontColor=E2E8F0&fontAlignY=42&desc=BACKEND%20ENGINEER%20%2F%20DIGITAL%20BUILDER&descSize=13&descColor=67E8F9&descAlignY=65&fontFamily=Space%20Grotesk&animation=fadeIn" />
+</div>---
 
-<br/>
+ABOUT
 
-<sub>DESIGNING • DEVELOPING • BUILDING</sub>
+Developer focused on building backend systems, API integrations, and digital solutions.
 
-<br/><br/>
+«Backend Systems
+REST API Integration
+WhatsApp Bot API
+Digital Automation»
 
-**Building reliable systems and meaningful digital experiences.**
+---
 
-<br/><br/>
+TECH STACK
 
-<a href="https://daffaputra.id">
-<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-DAFFAPUTRA.ID-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
-
-## About
-
-I'm a developer passionate about backend engineering, API development, and digital solutions.
-
-My focus is building efficient systems, connecting services, and developing applications that solve real problems.
-
-<br/>
-
-## Core Technologies
-
-<div align="center">
-
-<table>
+<div align="center"><table>
 <tr>
-<td align="center" width="50%" bgcolor="#111827">
-
+<td align="center" width="150">
 <br/>
-
-<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/node-js.svg" width="48" height="48" alt="Node.js"/>
-
+<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/brands/node-js.svg" width="52" height="52" alt="Node.js"/>
 <br/><br/>
-
-<strong>NODE.JS</strong>
-
+<strong>Node.js</strong>
+<br/>
 <sub>JavaScript Runtime</sub>
-
 <br/><br/>
-
 </td>
-<td align="center" width="50%" bgcolor="#111827">
-
+<td align="center" width="150">
 <br/>
-
-<img src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/svgs/solid/server.svg" width="48" height="48" alt="Express.js"/>
-
+<img src="https://cdn.simpleicons.org/express/FFFFFF" width="52" height="52" alt="Express.js"/>
 <br/><br/>
-
-<strong>EXPRESS.JS</strong>
-
+<strong>Express.js</strong>
+<br/>
 <sub>Backend Framework</sub>
-
 <br/><br/>
-
 </td>
 </tr>
-</table>
+</table></div>---
 
-</div>
+PORTFOLIO
 
-<br/>
-
-## What I Build
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/BACKEND%20ENGINEERING-111827?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20API-111827?style=for-the-badge"/>
+<div align="center">Explore my work and projects.
 
 <br/><br/>
-
-<img src="https://img.shields.io/badge/WHATSAPP%20INTEGRATION-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIGITAL%20AUTOMATION-111827?style=for-the-badge"/>
-
-</div>
-
-<br/>
-
-## Current Focus
-
-Building backend applications and API-driven solutions with an emphasis on:
-
-- Clean and maintainable architecture.
-- Reliable API integrations.
-- Practical automation.
-- Performance and functionality.
-
-<br/>
-
-## Connect
-
-<div align="center">
 
 <a href="https://daffaputra.id">
-<img src="https://img.shields.io/badge/WEBSITE-0B1220?style=for-the-badge&logo=googlechrome&logoColor=67E8F9"/>
-</a>
-<a href="https://github.com/Daff404">
-<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/daffaputra.id-111827?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="daffaputra.id"/>
+</a></div>---
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Daff404&label=PROFILE%20VISITORS&color=0891B2&style=flat-square"/>
-
-<br/><br/>
-
-<sub>© 2026 DAFFA PUTRA — All rights reserved.</sub>
-
-</div>
+<div align="center"><img src="https://komarev.com/ghpvc/?username=Daff404&label=PROFILE+VIEWS&color=64748B&style=flat-square" alt="Profile Views"/></div>
